@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TASK A1 (1 pt): Add Tailwind Play CDN in <head> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Random User (GET)</title>
+  </head>
+
+  <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <!-- TASK A1 (2 pts): Create a centered card layout -->
+    <div class="w-full max-w-md p-8 bg-white rounded-lg shadow-lg">
+      <!-- Title -->
+      <h1 class="text-2xl font-bold mb-6 text-gray-800">Random User (GET)</h1>
+
+      <!-- Button -->
+      <button
+        id="btnLoad"
+        class="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded mb-2"
+      >
+        Load user
+      </button>
+
+      <!-- Clear Button -->
+      <button
+        id="btnClear"
+        class="w-full bg-gray-400 hover:bg-gray-500 text-white font-semibold py-2 px-4 rounded mb-4"
+      >
+        Clear
+      </button>
+
+      <!-- Status Text Area -->
+      <textarea
+        id="status"
+        class="w-full h-24 p-3 border border-gray-300 rounded resize-none text-sm text-gray-700 mb-4"
+        placeholder="Status updates will appear here..."
+        readonly
+      ></textarea>
+
+      <!-- Result Area (hidden at first) -->
+      <div
+        id="result"
+        class="hidden p-4 bg-gray-50 border border-gray-200 rounded text-gray-800"
+      >
+        <!-- Results will be displayed here -->
+      </div>
+    </div>
+
+
+    <!-- TASK A1 (1 pt): Link get/app.js (use defer) -->
+    <script src="./app.js" defer></script>
+
+
+  </body>
+</html>
